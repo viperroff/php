@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    ::selection {
+        @apply bg-accent text-ink;
+    }
+
+    input[type='date']::-webkit-calendar-picker-indicator {
+        filter: invert(0.7);
+    }
+}
+
+@layer components {
+    .container-x {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .label-caps {
+        @apply text-[11px] uppercase tracking-[0.25em] text-muted;
+    }
+
+    .input-dark {
+        @apply block w-full border border-line bg-surface px-4 py-2.5 text-sm text-white placeholder-muted/60 transition focus:border-accent focus:outline-none;
+    }
+}
